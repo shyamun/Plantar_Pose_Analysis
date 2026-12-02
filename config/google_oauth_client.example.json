@@ -1,0 +1,12 @@
+{
+  "_readme": "EXAMPLE ONLY. The developer replaces this with the OAuth client of the app: Google Cloud Console -> APIs & Services -> Credentials -> Create credentials -> OAuth client ID -> Application type 'Desktop app' -> Download JSON, saved as config/google_oauth_client.json. Users never handle this file. See GOOGLE_DRIVE_SETUP.md, part A.",
+  "installed": {
+    "client_id": "PASTE-YOUR-CLIENT-ID.apps.googleusercontent.com",
+    "project_id": "your-google-cloud-project",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_secret": "PASTE-YOUR-CLIENT-SECRET",
+    "redirect_uris": ["http://localhost"]
+  }
+}

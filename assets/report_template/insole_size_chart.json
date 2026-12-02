@@ -1,0 +1,5 @@
+{
+  "note": "Insole (footbed) area per shoe size for the report's 'Insole area' and '% of total' rows. Enter the clinic's size chart: the key must match the Shoe size typed in Data Collection (case and extra spaces are ignored), the value is the insole area in cm2. Example: \"UK 8\": 190.0",
+  "unit": "cm2",
+  "sizes": {}
+}

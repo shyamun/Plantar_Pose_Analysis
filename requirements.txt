@@ -1,0 +1,37 @@
+# Plantar Pose Analysis 1.3 - Plantar Analysis Framework + OpenPose + Predictor + Google Drive
+#   python -m pip install -r requirements.txt
+# (create_desktop_shortcut.py does this for you)
+
+PySide6>=6.5          # the window / GUI (Qt)
+numpy>=1.23
+opencv-python>=4.8   # also runs OpenPose BODY_25 (cv2.dnn) and the cameras
+matplotlib>=3.7       # 3.7+ needed for the report's shared legends
+scipy
+pandas
+openpyxl              # .xlsx result tables
+pillow
+pyserial              # pressure mat (Arduino) over USB
+reportlab>=3.6        # PDF reports
+imageio-ffmpeg        # v38.10: ffmpeg for Settings -> Data Processing -> Delete 1st 5 seconds
+
+# Only for the old Tk interface in legacy_tk_gui/ (not needed by the new app):
+#   python -m pip install "ttkbootstrap>=1.10,<2"
+
+# Predictor (from Plantar Analysis Framework v38.17): Spot Marching model training / prediction
+scikit-learn>=1.3       # integrated Predictor training and evaluation
+joblib>=1.3            # saved Predictor models
+xgboost>=2.0           # optional Predictor algorithm (the app works without it; XGBoost is then not offered)
+
+# Google Drive cloud storage (1.1): direct connection with each user's own Google account (OAuth 2.0 + PKCE)
+# and the Drive REST API through google-auth's authorised requests session. google-api-python-client and
+# google-auth-httplib2 (v38.18) are no longer needed.
+google-auth>=2.29
+google-auth-oauthlib>=1.2.1     # brings requests-oauthlib / requests
+requests>=2.31
+
+# 1.3: the built-in arthritis model needs nothing extra (plain Python). Only the optional tool
+# tools/report_parameter_extraction.py (reads report PDFs) needs:  python -m pip install pypdf
+
+# OpenPose (camera pose analysis) needs no extra package: it runs on OpenCV's DNN module (opencv-python above).
+# Its model file, models/body_25/pose_iter_584000.caffemodel (105 MB), ships with the app; if it is missing,
+# Create Desktop Shortcut.bat or Pose Analysis -> Get the model fetches it.
