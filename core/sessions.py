@@ -52,7 +52,7 @@ TIMESTAMP_FORMATS = (
     "%d-%m-%Y",
 )
 
-
+#jkhduchkvdkfb
 def kind_of(analysis_dir_name):
     lower = str(analysis_dir_name).lower()
     if "dynamic" in lower:
