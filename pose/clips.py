@@ -36,6 +36,25 @@ Speed
     between are filled by interpolation of the joint positions (pose/analysis.py, gaps up to 0.25 s).
 """
 #adding dummy line
+"""
+adding more dummy values
+
+
+
+
+
+
+
+
+
+
+
+
+adding """
+
+
+
+
 import csv
 import json
 import os
@@ -47,7 +66,12 @@ import numpy as np
 from . import analysis, media
 from .engine import MODELS
 from .tracker import PoseTracker
+"""
+adding
 
+
+
+"""
 POSE_FOLDER = "pose"
 CACHE_VERSION = 4          # the keypoints: an analysis with this version is valid (1.2 did not change them)
 EXPORT_VERSION = 2         # the tables: older ones are written again from the saved keypoints when opened
